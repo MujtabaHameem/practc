@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .columns{
+            display: grid;
+            /* grid-template-columns: auto auto auto auto; */
+            grid-template-columns: repeat(auto-fit , minmax(300px, 1fr));
+
+            gap: 10px;
+            padding: 10px 20px;
+            height: 200px;
+            /* justify-content: center; */
+            /* align-items: center; */
+        }
+        .columns>div{
+            background-color: grey;
+            border: 1px solid black;
+            /* text-align: center; */
+        }
+        .item1{
+            /* grid-column: 1/ span 2; */
+        }
+        .item2{
+            /* grid-row: 2 / span 1; */
+        }
+    </style>
+    <div class="columns">
+        <div class="item1">Main-1</div>
+        <div class="item2">Main-2</div>
+        <div class="item3">Main-3</div>
+        <div class="item4">Main-4</div>
+        <div class="item5">Main-5</div>
+    </div>
+    </body>
+</html5

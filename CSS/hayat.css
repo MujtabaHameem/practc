@@ -1,0 +1,442 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", sans-serif;
+}
+
+.hayat-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    margin: 30px 50px;
+}
+
+.hayat-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+}
+
+#arrowdown::after {
+    content: "";
+    padding: 1px 10px;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    background: url("../Images/down-arrow.png") no-repeat center / contain;
+    /* vertical-align: middle; */
+}
+
+.hayat-nav>a {
+    text-decoration: none;
+    font-size: 20px;
+    color: BLACK;
+}
+
+.hayat-logo {
+    flex-wrap: wrap;
+    width: 20%;
+}
+
+.hayat-logo img {
+    width: 200px;
+    height: auto;
+}
+
+.hayat-phase1 {
+    background-image: url(../Images/weed.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.hayat-icons {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding: 0 20px;
+}
+
+.hayat-icons img {
+    width: 30px;
+    height: 30px
+}
+
+.hayat-phase1 {
+    padding: 150px 30px;
+}
+
+.hayat-phase1 h1 {
+    font-size: 55px;
+    color: #FFFFFF;
+    text-align: left;
+}
+
+.hayat-phase1 p {
+    font-size: 18px;
+    color: #FFFFFF;
+}
+
+.hayat-phase1 button {
+    border: none;
+    padding: 10px 20px;
+    background-color: #EFC360;
+}
+
+.hayat-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 100px 0;
+}
+
+.hayat-card1 {
+    padding: 20px 20px;
+    background-image: url(../Images/weed\ 3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 5px;
+    width: 500px;
+}
+
+.card2 {
+    background-image: url(../Images/weed\ 2.png);
+}
+
+.hayat-card1 button {
+    border: none;
+    padding: 10px 20px;
+    background-color: #056839;
+    color: #F1F4FA;
+}
+
+.section h1 {
+    text-align: center;
+}
+
+#h1 {
+    color: #056839;
+}
+
+.products {
+    box-shadow: 0 0 5px black;
+    border-radius: 20px;
+    width: 300px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-image img {
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.img6 img {
+    height: 257px;
+}
+
+.price-cart {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 20px;
+    align-items: center;
+}
+
+.price-cart button {
+    border: none;
+    border-radius: 10px;
+    padding: 0 40px;
+    background-color: #056839;
+    color: #F1F4FA;
+    height: 40px;
+}
+
+.price-cart p {
+    color: #056839;
+    font-weight: 700;
+}
+
+.product-details h3 {
+    text-align: left;
+    padding: 0 10px;
+    font-weight: 500;
+}
+
+.stars {
+    text-align: left;
+    padding: 0 10px;
+    font-weight: 500;
+}
+
+.hayat-phase2 {
+    margin: 100px auto;
+    line-height: 20px;
+    background-image: url(../Images/weed\ 4.png);
+    text-align: left;
+}
+
+.hayat-phase2 h1 {
+    font-size: 50px;
+    color: black;
+}
+
+.hayat-phase2 button {
+    background-color: #056839;
+    color: #F1F4FA;
+    border-radius: 5px;
+    padding: 10px 40px;
+}
+
+.hayat-phase2 p {
+    color: #464646;
+}
+
+#beauty {
+    /* padding-bottom: 0; */
+    color: #056839;
+}
+
+#pro {
+    color: #056839;
+}
+
+.powered {
+    display: flex;
+    justify-content: center;
+    line-height: 45px;
+}
+
+.powered h1 {
+    font-size: 40px;
+    /* padding: 0 100px; */
+}
+
+#skin {
+    color: #056839;
+}
+
+.hayat-component {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hayat-component img {
+    width: 134px;
+    height: 134px;
+}
+
+.reviews {
+    margin: 100px auto;
+    text-align: center;
+    font-size: 40px;
+}
+
+#reviews {
+    color: #056839;
+}
+
+.hayat-review-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 100px auto;
+}
+
+.hayat-review {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid grey;
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+    width: 400px;
+    height: 200px;
+    padding: 10px 20px;
+}
+
+.hayat-review-img img {
+    margin: 0;
+    padding: 0 10px;
+}
+
+.hayat-review-info h3 {
+    font-size: 18px;
+}
+
+.hayat-review-info p {
+    font-size: 16px;
+}
+
+.phase3 {
+    background-image: url(../Images/weed\ 5.png);
+    text-align: center;
+}
+
+.phase3 h1 {
+    text-align: center;
+}
+
+#offer {
+    color: #EFC360;
+}
+
+.hayat-subscription {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 380px;
+    padding: 10px 20px;
+    width: 500px;
+    /* height: 200px; */
+    background: #f2f2f2;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.hayat-subscription input {
+    flex: 1;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.hayat-subscription button {
+    background: #006837;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 30px;
+}
+
+
+
+.hayat-icons-1 {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px 0;
+}
+
+.hayat-delivery {
+    text-align: center;
+    padding: 0px 50px;
+}
+
+.hayat-delivery img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.hayat-border {
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    width: 80px;
+    padding: 40px;
+    margin: auto;
+}
+
+.hayat-icons h3 {
+    color: #006837;
+    font-size: 20px;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.hayat-icons p {
+    color: #555;
+    font-size: 16px;
+}
+
+.hayat-footer {
+    /* display: flex; */
+    /* display: flex; */
+    background-color: #FFF5ED;
+    /* border: none; */
+}
+
+.row1 {
+    display: flex;
+}
+
+.row2 {
+    text-align: center;
+    text-decoration: underline;
+}
+
+.hayat-end {
+    display: block;
+    background: #FFF5ED;
+    padding: 20px 30px;
+}
+
+.hayat-end>h1 {
+    font-size: 50px;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.hayat-end>p {
+    font-size: 18px;
+}
+
+#Care {
+    color: #006837;
+}
+
+.hayat-anchor {
+    margin: 30px 30px;
+    padding: 10px 20px;
+
+}
+
+.hayat-anchor a {
+    padding: 5px 20px;
+    display: block;
+    text-decoration: none;
+    color: #464646;
+    font-size: 16px;
+    /* row-gap: 50px; */
+}
+
+#anchorr {
+    color: #006837;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.hayat-anchor2 {
+    margin: 30px 30px;
+    padding: 12px 20px;
+}
+
+.hayat-anchor2 a {
+    padding: 5px 20px;
+    display: block;
+    text-decoration: none;
+    color: #464646;
+}
+
+.hayat-follow {
+    padding: 10px 20px;
+}
+
+.hayat-follow h3 {
+    color: #006837;
+}

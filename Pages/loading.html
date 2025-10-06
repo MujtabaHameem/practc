@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .loading{
+            width: 500px;
+            height:25px;
+            margin:100px auto;
+            background-color:rgb(103, 104, 107);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid black;
+        }
+        .loading-bar{
+            height:100px;
+            width:0;
+            background-color: rgb(0, 0, 0);
+            transition: 1s ease-in-out;
+            /* animation-duration: 2s; */
+            animation: game 6s ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        
+        @keyframes game{
+            0%{
+                width:0;
+            }
+            25%{
+                width:25%;
+            }
+            50%{
+                width:50%;
+            }
+            75%{
+                width:75%;
+            }
+            100%{
+                width:100%;
+            }
+        }
+        /* .container{ */
+            width:600px;
+            height:30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 100px auto;
+            border:1px solid black;
+            border-radius: 40px;
+            background-color: #2d2d2d;
+            
+        }
+    </style>
+    <div class="container">
+    <div class="loading">
+        <div class="loading-bar"></div>
+    </div>
+    </div>
+</body>
+</html>

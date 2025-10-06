@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        :root {
+            --advance-color: #DCD0A8;
+            --primary-color: #AEC8A4;
+            --secondary-color: #8A784E;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .section1 {
+            /* background-color: var(--advance-color); */
+            color: var(--secondary-color);
+            padding: 50px 250px;
+            /* font-weight: 700; */
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            text-align: center;
+            background-image: url(th.png);
+            /* background-repeat: no-repeat; */
+            /* background-size: cover; */
+        }
+
+        .section1>button {
+            background-color: var(--secondary-color);
+            border: none;
+            /* color: #A7C1A8; */
+            border-radius: 20px;
+            color: var(--primary-color);
+            padding: 10px 30px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .section1 h1 {
+            font-size: 45px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .section1 p {
+            font-size: 22px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+
+        .section2 {
+            display: flex;
+            flex-wrap: wrap;
+            row-gap: 10px;
+            justify-content: space-evenly;
+            align-items: center;
+            /* margin: 100px 60px; */
+            padding: 100px 20px;
+            /* width: 600px; */
+            /* height: 200px; */
+            /* border: 2px solid black; */
+            /* border-radius: 10px; */
+            /* overflow: hidden; */
+            background-color: var(--advance-color);
+        }
+
+        .card img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .card .image {
+            text-align: center;
+        }
+
+        .content {
+            font-size: 22px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: var(--secondary-color);
+            padding: 0 20px;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        .card {
+            border: 2px solid var(--secondary-color);
+            padding: 20px;
+        }
+
+
+
+        .section3 {
+            /* display: grid; */
+            /* grid-template-columns: auto auto; */
+            /* margin: 100px auto; */
+            /* grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); */
+            /* border: 2px solid black; */
+            /* width: 500px; */
+            /* height: 200px; */
+            /* background-color: #8A784E; */
+            /* gap: 10px; */
+            padding: 50px 80px;
+
+        }
+
+        .gallery-grid {
+            border: 2px solid black;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 5px;
+            text-align: center;
+
+            /* width: 300px; */
+            /* height: 100px; */
+        }
+
+        .gallery-grid div img {
+            width: 100%;
+            height: 100%;
+        }
+
+        @media (425px < width < 1024px) {
+            .section1{
+                padding: 50px;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            .section1 h1{
+                font-size: 35px;
+            }
+        }
+        @media ( 320px >  width ) {
+            .section1{
+                color: grey;
+                padding: 10px;
+
+            }
+        }
+    </style>
+    <!-- 
+    NOTE: 3 colors theme root, 
+    equal padding on both section 2 and 3,
+    font-sizes:-
+    -->
+
+
+
+    <!-- Section with Bg image fit on cover -->
+    <section class="section1">
+        <h1>Hello World</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ex quas a voluptas iure consequatur consectetur
+            porro dolores illo doloribus quis.</p>
+        <button>Click Here</button>
+    </section>
+
+
+    <!-- Section with 3 horizontal cards -->
+
+    <section class="section2">
+        <div class="card">
+            <div class="image">
+                <img src="3.png" alt="">
+            </div>
+            <div class="content">
+                <h3>Mujtaba</h3>
+                <p>Web Developer</p>
+                <button>Contact me</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="image">
+                <img src="3.png" alt="">
+            </div>
+            <div class="content">
+                <h3>Mujtaba</h3>
+                <p>Web Developer</p>
+                <button>Contact me</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="image">
+                <img src="3.png" alt="">
+            </div>
+            <div class="content">
+                <h3>Mujtaba</h3>
+                <p>Web Developer</p>
+                <button>Contact me</button>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <!-- Section with stylish Image Gallery -->
+    <section class="section3">
+        <h1>Image Gallery</h1>
+        <div class="gallery-grid">
+            <div><img src="1.png" alt=""></div>
+            <div><img src="2.png" alt=""></div>
+            <div><img src="3.png" alt=""></div>
+            <div><img src="4.png" alt=""></div>
+            <div><img src="5.png" alt=""></div>
+            <div><img src="6.png" alt=""></div>
+        </div>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <div id="document">
+        <h1 id="doc"></h1>
+
+        <p id="info"></p>
+        
+    </div>
+    <script>
+        document.getElementById("document").style.border= "2px solid black";
+        document.getElementById("doc").style.textAlign="center";
+        document.getElementById("doc").style.fontSize="50px";
+        document.getElementById("doc").style.color="red";
+        document.getElementById("doc").innerText = "Hi, I'm Mujtaba ";
+        
+        document.getElementById("info").style.textAlign="center".innerText= 'hello welcome to our  website, here you can find amazing product;';
+        let hobby = "playing video games";
+        console.log("My hobby is: " + typeof hobby);
+        let enemy = 12;
+        console.log("the final value is:" + enemy + typeof enemy);
+        let friend = null;
+        console.log("i think her final result will be: " + friend);
+        let my = false;
+        console.log("the answer is:" + my + typeof my);
+        let he = [6, 7, 1, 2, 4, 3, "maybe", "does", "there", "not", false, true]
+        console.log(he)
+        console.log(he[3])
+        console.log(he[8])
+        console.log(he[11])
+        console.log(he[12])
+        let is = 122734583649n;
+        console.log(is + typeof is)
+        let x;
+        console.log(typeof x)
+        let b = {
+            name: "murtuza",
+            age: 23,
+            IsHeAStudent: true,
+        }
+        console.log(b.age)
+
+
+        //comparison
+        let a = 39;
+        let c = 40;
+        console.log(a <= c);
+        console.log(a >= c);
+        console.log(a > c);
+        console.log(a < c);
+        console.log(a == c);
+        console.log(a === c);
+
+        //arthematic
+        let d = 30;
+        let e = 20;
+        console.log("the value of y is:" + (d + e));
+        console.log("the value of y is:" + (d - e));
+        console.log("the value of y is:" + (d * e));
+        console.log("the value of y is:" + (d / e));
+        console.log("the value of y is:" + (d % e));
+
+        //logic
+        console.log(d <= e && d >= e);
+        console.log(d >= e || d <= e);
+
+        // let admission = 19;
+
+        // if (admission > 18) {
+        //     console.log("You are eligible for admission.")
+        // }
+        // else {
+        //     console.log("You are not eligible for admission.")
+        // }
+        // admission2
+       let name =  "mujtaba hameem";
+       let name2= "masharib khan";
+       console.log(name + " is a friend of " + name2);
+       //literals
+       console.log(` ${name} is a friend of ${name2}`);
+       console.log(name.slice(12));
+       console.log(name2.slice(4,6));
+       console.log(name.length);
+       console.log(name2.length);
+       console.log(name.replace("hameem","shaikh"));
+       console.log(name2.replace("khan","muzzamil"));
+       console.log(name.concat(" and ", name2 , " are going to college."));
+    //    console.log(name.trim());
+    // console.log(name2.trim());
+    console.log(name.toUpperCase());
+    console.log(name.toLowerCase());
+    console.log(name2.toUpperCase());
+    console.log(name2.toLowerCase());
+
+    //new
+    let be = ["mujtaba", "masharib", "muzzamil"]
+    console.log(be.push("Ariaz"));
+    </script>
+</body>
+
+</html>

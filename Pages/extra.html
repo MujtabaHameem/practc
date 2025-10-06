@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid with Inner Text</title>
+  <style>
+    body {
+      background: #0e0e0e;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+    }
+
+    .grid-item {
+      background: #111;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: left;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .grid-item span {
+      display: inline-block;
+      background: #6c4cff;
+      color: #fff;
+      font-weight: bold;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 30px;
+      margin-bottom: 10px;
+    }
+
+    .grid-item h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .grid-item p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #ccc;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <div class="grid-item">
+      <span>1</span>
+      <h3>Expertise</h3>
+      <p>When working on projects by yourself, there will always be times when things don’t go as planned</p>
+    </div>
+
+    <div class="grid-item">
+      <span>2</span>
+      <h3>Time Savings</h3>
+      <p>Working with a company like ours allows you to save valuable time because all our employees are experts in their field</p>
+    </div>
+
+    <div class="grid-item">
+      <span>3</span>
+      <h3>Cost Saving</h3>
+      <p>One thing about running a small business is that costs tend to add up quickly</p>
+    </div>
+
+    <div class="grid-item">
+      <span>4</span>
+      <h3>Scalability</h3>
+      <p>Another benefit of working with us is that we offer unlimited scalability options</p>
+    </div>
+
+    <div class="grid-item">
+      <span>5</span>
+      <h3>Branding & Identity</h3>
+      <p>Your brand identity should represent your values and goals while being consistent across multiple platforms</p>
+    </div>
+
+    <div class="grid-item">
+      <span>6</span>
+      <h3>Customer Service</h3>
+      <p>It goes without saying that customer support is vital to any successful business</p>
+    </div>
+
+    <div class="grid-item">
+      <span>7</span>
+      <h3>Access To Resources</h3>
+      <p>Many businesses struggle to reach their full potential due to a lack of resources</p>
+    </div>
+
+    <div class="grid-item">
+      <span>8</span>
+      <h3>Ongoing Support</h3>
+      <p>Once you sign up with us, we'll continue to monitor your progress throughout the year</p>
+    </div>
+  </div>
+</body>
+</html>
+<!-- 
+    primary
+    secondary
+    info
+    danger
+    warning
+    success
+    dark
+    light 
+    -->
+
+    <div class="container border bg-dark my-5 p-5">
+        <h1 class="text-light text-center fs-1 fw-bold fst-italic fd-underline">This is Container</h1>
+    </div>

@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+h1, h2, h3, h4, h5, h6{
+    font-style: italic;
+    font-size: 70px;
+}
+p, a, li, span{
+    color: #333;
+}
+.hero{
+    display: flex;
+    /* flex-direction: row-reverse; */
+    align-items: center;
+    justify-content: center;
+}
+.image{
+    width: 50%;
+}
+.content{
+    width: 50%;
+}
+.content img{
+    display: block;
+}
+.image img{
+    width: 100%;
+}
+
+.hero_heading{
+    font-size: 50px;
+}
+.content h1{
+    font-size: 50px;
+    font-weight: 700;
+    color: #333;
+    font-style: normal;
+}
+.content p{
+    font-size: 20px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.hello{
+    /* font-size: 70px; */
+}
+
+/* h1{
+    font-size: 10px;
+} */
+
+#inline{
+    display: inline-block;
+}
+#para{
+    display: inline-block;
+}
+
+.box{
+    border: 2px solid black;
+    width: 400px;
+    background-color: #007bff;
+    border-radius: 20px;
+    /* padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px; */
+    padding: 20px;
+    margin: 20px;
+}
+.box p, .box h1{
+    color: white;
+    padding: 0;
+    margin: 0;
+}
+
+#box1{
+   margin: 20px auto;
+}

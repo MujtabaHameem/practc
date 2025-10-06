@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function newgame(){
+            while(true) {
+                const random1 = Math.floor(Math.random() * 6);
+                const user = prompt("Guess the between 0 & 5");
+                if(user === null){
+                    alert("Game Cancelled");
+                    break;
+                }
+                const number2 = Number(user);
+
+                if(isNaN(number2) || number2 < 0  || number2 > 5){
+                    alert("Please Enter a valid number between 0 & 5;");
+                    continue;
+                }
+                if (number2 === random1) {
+                    alert("🎉 Congratulations! You win!");
+                }else{
+                    const playAgain1 = confirm(`😢 Alas! You lose.\nThe correct number was ${randomNumber}.\nWant to play again?`);
+                    if (!playAgain1){
+                        alert("THANKS FOR PLAYING!");
+                        break;
+                    }else {
+                        continue;
+                    }
+                }
+                const again1 = confirm("want to play again?");
+                if (!again1){
+                    alert("THANKS FOR PLAYING!");
+                    break;
+                }
+            }
+        }
+        newgame()
+    </script>
+</body>
+</html>

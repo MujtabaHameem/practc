@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydrating Face Cream - Skincare</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #e6f0ec;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      color: #2e4d42;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      object-fit: cover;
+    }
+
+    .product-details h2 {
+      font-size: 2rem;
+      margin: 0 0 1rem;
+      color: #2e4d42;
+    }
+
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #111;
+      margin: 0.5rem 0 1rem;
+    }
+
+    .description {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 1.5rem;
+    }
+
+    button {
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      background: #2e4d42;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1f362f;
+    }
+
+    .extra-info {
+      margin-top: 2rem;
+    }
+
+    .extra-info h3 {
+      margin-bottom: 0.5rem;
+      color: #2e4d42;
+    }
+
+    .extra-info p {
+      color: #555;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Skincare Product</h1>
+  </header>
+
+  <div class="container">
+    <!-- Product Image -->
+    <div class="product-image">
+      <img src="https://via.placeholder.com/500x500" alt="Hydrating Face Cream">
+    </div>
+
+    <!-- Product Details -->
+    <div class="product-details">
+      <h2>Hydrating Face Cream</h2>
+      <div class="price">$25</div>
+      <p class="description">
+        A lightweight daily moisturizer enriched with hyaluronic acid and aloe vera. Keeps your skin hydrated, smooth, and glowing all day long. Perfect for normal to dry skin.
+      </p>
+      <button>Add to Cart</button>
+
+      <div class="extra-info">
+        <h3>How to Use</h3>
+        <p>Apply evenly to face and neck every morning and evening after cleansing.</p>
+
+        <h3>Ingredients</h3>
+        <p>Aqua, Aloe Vera Extract, Hyaluronic Acid, Vitamin E, Glycerin, Natural Oils.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

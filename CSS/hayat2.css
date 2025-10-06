@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", sans-serif;
+}
+
+.hayat-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    margin: 30px 50px;
+}
+
+#icons img {
+    width: 30px;
+    height: 30px;
+}
+
+.hayat-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+}
+
+#arrowdown::after {
+    content: "";
+    padding: 1px 10px;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    background: url("../Images/down-arrow.png") no-repeat center / contain;
+    /* vertical-align: middle; */
+}
+
+.hayat-nav>a {
+    text-decoration: none;
+    font-size: 20px;
+    color: BLACK;
+    /* width: 70%; */
+}
+
+.hayat-logo {
+    flex-wrap: wrap;
+    width: 20%;
+}
+
+.hayat-logo img {
+    width: 200px;
+    height: auto;
+}
+
+.hayat-coupens {
+    display: block;
+    column-gap: 20px;
+    /* padding: 20px 20px; */
+    margin: 50px auto;
+}
+
+.hayat-coupens a {
+    text-decoration: none;
+    color: #464646;
+    padding: 0 15px;
+    /* gap: 10px; */
+}
+
+#coupens1 {
+    width: 20px;
+    height: 20px;
+}
+
+.hayat-shop-con {
+    display: flex;
+
+}
+
+.hayat-supply {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    padding: 90px 10px;
+}
+
+.hayat-supply img {
+    width: 200px;
+}
+
+.hayat-product img {
+    padding: 110px 30px;
+    height: 500px;
+}
+
+.hayat-info {
+    padding: 100px 10px;
+}
+
+.hayat-info h1 {
+    font-size: 30px;
+}
+
+#reviews {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 10px;
+}
+
+#reviews p {
+    font-size: 18px;
+}
+
+#same {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#same p {
+    color: red;
+    font-size: 16px;
+}
+
+#same h2 {
+    text-decoration: line-through grey;
+    color: grey;
+    font-size: 20px;
+    margin: 10px 5px;
+}
+
+#rupess {
+    margin: 1px 5px;
+    /* padding: 1px 5px; */
+    font-size: 25px;
+    color: #353434;
+}
+
+.hayat-info p {
+    color: #464646;
+    font-size: 14px;
+}
+
+#add-to-cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* margin: 1px 1px; */
+    /* padding: 1px 15px; */
+    font-size: 16px;
+    color: #636363;
+}
+
+#add-to::before {
+    content: "";
+    padding: 1px 15px;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    background: url("../Images/minus.png") no-repeat center / contain;
+    vertical-align: middle;
+}
+
+#add-to::after {
+    content: "";
+    padding: 1px 15px;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    background: url("../Images/plus.png") no-repeat center / contain;
+    vertical-align: middle;
+}
+
+.hayat-info button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 35px;
+    background-color: #056839;
+    color: #F1F4FA;
+    cursor: pointer;
+    box-shadow: 0 0 5px black;
+}
+
+#cart-img {
+    display: inline-block;
+    /* width: 20px; */
+    vertical-align: middle;
+    /* column-gap: 20px; */
+}
+
+.hayat-description {
+    margin: 10px 10px;
+}
+
+.hayat-description button {
+    margin: 0 10px;
+    padding: 20px 30px;
+    font-size: 16px;
+    background-color: #056839;
+    color: white;
+    border: none;
+}
+
+.Description {
+    border: 1px solid grey;
+    padding: 10px 20px;
+    margin: 0 10px;
+}

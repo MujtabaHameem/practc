@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+<style>
+    div{
+        text-align: center;
+        margin: 50px auto;
+        border: 1px solid black;
+        width: 500px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    button{
+        padding: 10px;
+        margin-top: 20px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    h1{
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-bottom: 20px;
+    }
+
+</style>
+
+
+<div>
+    <h1 id="senjoke">Random Joke</h1>
+    <button onclick="getJoke()">Get a Random Joke</button>
+    </div>
+
+
+
+    <script>
+
+        // let a = 10;
+        // console.log(a);
+
+        // let number = Math.floor(Math.random() * 10);
+
+        let jokes = [
+            {
+                id: 1,
+                joke: "Why don't scientists trust atoms? Because they make up everything!"
+            },
+            {
+                id: 2,
+                joke: "Why did the scarecrow win an award? Because he was outstanding in his field!"
+            },
+            {
+                id: 3,
+                joke: "Why don't skeletons fight each other? They don't have the guts."
+            },
+            {
+                id: 4,
+                joke: "What do you call fake spaghetti? An impasta!"
+            },
+            {
+                id: 5,
+                joke: "Why did the bicycle fall over? Because it was two-tired!"
+            },
+            {
+                id: 6,
+                joke: "What do you call cheese that isn't yours? Nacho cheese!"
+            },
+            {
+                id: 7,
+                joke: "Why did the math book look sad? Because it had too many problems."
+            }
+        ]
+
+        // let index = Math.floor(Math.random() * jokes.length - 1 );
+        // senjoke.innerHTML = jokes[index].joke;
+
+        // console.log(jokes[index].joke);
+
+        function getJoke() {
+            let index = Math.floor(Math.random() * jokes.length);
+            senjoke.innerHTML = jokes[index].joke;
+            // document.location.reload();
+        }
+
+        
+
+        // let jokes2 = [
+        //     1, "Why did the bicycle fall over? Because it was two-tired!", "English", "General", "Funny", "https://www.rd.com/article/best-jokes-of-all-time/", 4.5
+        // ]
+        // console.log(jokes2[1]);
+        
+
+        // let jokes3 = {
+        //     id: 1,
+        //     joke: "Why did the bicycle fall over? Because it was two-tired!",
+        //     language: "English",
+        //     type: "General",
+        //     category: "Funny",
+        //     reference: "https://www.rd.com/article/best-jokes-of-all-time/",
+        //     rating: 4.5
+        // }
+        // console.log(jokes3.joke);
+
+    </script>
+
+</body>
+
+</html>

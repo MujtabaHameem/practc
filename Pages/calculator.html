@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .diva {
+            background: linear-gradient(108deg, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+            /* border: 1px solid black; */
+            border-radius: 15px;
+            width: 500px;
+            height: 300px;
+            margin: 40px auto;
+            padding: 10px 20px;
+        }
+
+        .result {
+            display: block;
+        }
+
+        input {
+            background: linear-gradient(to right, rgb(208, 249, 255), rgb(242, 242, 255));
+            margin: 10px auto;
+            padding: 5px 5px;
+            /* border: none; */
+            width:230px;
+            border-radius: 10px;
+            /* border: none; */
+            outline: none;
+        }
+
+        #number1 {
+            color: red;
+        }
+
+        #number2 {
+            color: blue;
+        }
+
+        #submition {
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 5px 5px;
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+
+        }
+
+        button {
+            display: block;
+            /* justify-content: center; */
+            /* flex-direction: column; */
+            border: none;
+            margin: 5px 5px;
+            padding: 10px 10px;
+            border-radius: 10px;
+            background: linear-gradient(to right, rgb(208, 249, 255), rgb(242, 242, 255));
+        }
+    </style>
+    <h1 style="text-align: center; font-size: 50px; text-decoration: underline;">Calculator</h1>
+    <div class="diva">
+        <input type="number" name="" id="number1">
+        <!-- <input type="text" id="display" placeholder="0"> -->
+        <input type="number" name="" id="number2">
+        <button onclick="add()" class="result">add</button>
+        <button onclick="minus()" class="result1">subtract</button>
+        <button onclick="multiply()" class="result2">multiply</button>
+        <button onclick="divide()" class="result3">divide</button>
+        <button onclick="clearAll()" class="result4">clear</button>
+        <br>
+        <span id="submition">Result</span>
+    </div>
+    <script src="calculator.js"></script>
+</body>
+
+</html>

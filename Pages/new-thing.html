@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function guessNumberGame() {
+            while (true) {
+                // Generate random number between 0 and 5
+                const randomNumber = Math.floor(Math.random() * 6);
+
+                // Take user input
+                const userInput = prompt("Guess a number between 0 and 5:");
+
+                // If user cancels the prompt, end game
+                if (userInput === null) {
+                    alert("Game cancelled!");
+                    break;
+                }
+
+                // Convert input to number
+                const userNumber = Number(userInput);
+
+                // Check if valid input
+                if (isNaN(userNumber) || userNumber < 0 || userNumber > 5) {
+                    alert("Please enter a valid number between 0 and 5.");
+                    continue;
+                }
+
+                // Compare with random number
+                if (userNumber === randomNumber) {
+                    alert("🎉 Congratulations! You win!");
+                } else {
+                    const playAgain = confirm(`😢 Alas! You lose.\nThe correct number was ${randomNumber}.\nWant to play again?`);
+                    if (!playAgain) {
+                        alert("Thanks for playing!");
+                        break;
+                    } else {
+                        continue; // Restart loop
+                    }
+                }
+
+                // Ask if user wants to play again after winning
+                const again = confirm("Want to play again?");
+                if (!again) {
+                    alert("Thanks for playing!");
+                    break;
+                }
+            }
+        }
+
+        // Start the game
+        guessNumberGame();
+
+    </script>
+</body>
+
+</html>
