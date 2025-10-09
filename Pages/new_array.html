@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO App</title>
+</head>
+<body>
+    <script>
+        let tasks = [];
+
+        while(true){
+            let choice = prompt("what do you want to do?\n1. Add Task\n2. View New Task\n3. Exit");
+            if (choice === "1"){
+                let task = prompt ("Enter Your Task:");
+                if (task) {
+                    tasks.push(task);
+                    console.log(`Task added: "${task}"`);
+                }else{
+                    console.log("No task entered.")
+                }
+            }
+            else if (choice === "2"){
+                console.log("Your to-do list");
+                if (tasks.length === 0){
+                    console.log("No task yet!");
+                }else{
+                    for(let i = 0; i < tasks.length; i++){
+                        console.log(`${i + 1}. ${tasks[1]}`);
+                    }
+                }
+            }
+            else if (choice === "3" || choice === null){
+                console.log("existing to-do list. goodbye!");
+                break;
+            }
+            else{
+                console.log("Invaild choice. Please select 1, 2 or 3.");
+            }
+        }
+    </script>
+</body>
+</html>

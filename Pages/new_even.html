@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let number1 = parseInt(prompt("Enter a number"));
+
+        if (isNaN(number1)) {
+            alert("Not a valid number!");
+        }else {
+            if (number1 % 2 === 0) {
+                alert (` ${number1} is even`);
+            }else{
+                alert(` ${number1} is odd`);
+            }
+        }
+    </script>
+</body>
+</html>
